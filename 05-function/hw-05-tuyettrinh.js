@@ -100,8 +100,8 @@ const loginTestData = [
     },
   },
 ];
-
-// Khi làm với bộ data test này:
+//Note:
+//// Khi làm với bộ data test này:
 // - `formInput` nhận `loginTestData[i].formInput`
 // - `options` nhận `loginOptions`
 // - Ví dụ gọi hàm: `taoPayloadDangNhap(loginTestData[0].formInput, loginOptions)`
